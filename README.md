@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mishmeshti
 
-## Getting Started
+A cinematic, responsive romantic experience built with Next.js, React Three Fiber, Three.js, Framer Motion, GSAP, and Lucide.
 
-First, run the development server:
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Password configuration
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Password verification is handled server-side by `/api/unlock`. It does not expose the password in the client bundle.
 
-## Learn More
+Set the password in `.env.local`:
 
-To learn more about Next.js, take a look at the following resources:
+```env
+EXPERIENCE_PASSWORD=your-secret-password
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The included `.env.local` is for local development. On Vercel, add `EXPERIENCE_PASSWORD` under Project Settings > Environment Variables.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Personal content
 
-## Deploy on Vercel
+Edit `src/config/experience.ts` to change the recipient name, love letter, questions, music details, button labels, and final messages.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Music asset
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Add a properly licensed or original track at:
+
+```text
+public/audio/our-song.mp3
+```
+
+The custom player reports a missing track gracefully. No copyrighted music is downloaded or bundled.
+
+## Build and deploy
+
+```bash
+npm run build
+npm start
+```
+
+Deploy to Vercel as a Next.js project and configure `EXPERIENCE_PASSWORD` in the deployment environment.
