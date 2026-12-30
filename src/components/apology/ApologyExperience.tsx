@@ -86,23 +86,25 @@ function Message({ onContinue }: { onContinue: () => void }) {
 
   return (
     <Screen stageKey="apology-message">
-      <motion.article
-        className="glass-card apology-letter"
-        initial={{ opacity: 0, y: 26, scale: 0.97 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ duration: 0.8 }}
-      >
+      <div className="apology-letter-shell">
         <CryingCharacter />
-        <div className="apology-letter-text" aria-label={c.apology.message}>
-          {c.apology.message.slice(0, visible)}
-          {!complete && <span className="apology-caret" />}
-        </div>
-        {complete && (
-          <motion.button className="primary-button apology-button" onClick={onContinue} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
-            طب... <ArrowRight className="rtl-arrow" size={18} />
-          </motion.button>
-        )}
-      </motion.article>
+        <motion.article
+          className="glass-card apology-letter"
+          initial={{ opacity: 0, y: 26, scale: 0.97 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.8 }}
+        >
+          <div className="apology-letter-text" aria-label={c.apology.message}>
+            {c.apology.message.slice(0, visible)}
+            {!complete && <span className="apology-caret" />}
+          </div>
+          {complete && (
+            <motion.button className="primary-button apology-button" onClick={onContinue} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
+              طب... <ArrowRight className="rtl-arrow" size={18} />
+            </motion.button>
+          )}
+        </motion.article>
+      </div>
     </Screen>
   );
 }
