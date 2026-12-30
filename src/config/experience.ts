@@ -17,22 +17,16 @@ export const experienceConfig = {
     subtitle: "You make ordinary moments feel extraordinary.",
   },
   letter: {
-    title: "A Little Message For You",
-    message: `Dear Mishmeshti,
+    title: "رسالة صغيرة ليكي",
+    message: `يا منة ❤️
 
-I don't know if words will ever be enough to explain how special you are to me.
+حبيت أقولك إن وجودك في حياتي بيخلّي الأيام العادية ألطف وأجمل.
 
-You bring a kind of happiness into my life that is difficult to describe.
+ضحكتك وتفاصيلك الصغيرة ليهم مكانة خاصة عندي، وبفرح بكل لحظة بتجمعنا.
 
-Every little moment becomes more meaningful when you're part of it.
+أتمنى دايمًا تلاقي في حياتك راحة وفرحة على قد قلبك الجميل، وتفضلي عارفة إنك شخص غالي ومميز جدًا.
 
-I hope this little experience reminds you how precious you are.
-
-You deserve happiness, love, peace, and all the beautiful things this world has to offer.
-
-Always remember that you are someone truly special.
-
-With all my love.`,
+بحبك يا منوش، ويا أحلى مشمش ❤️`,
   },
   questions: [
     {

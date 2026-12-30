@@ -215,10 +215,11 @@ button { cursor: pointer; }
   max-height: calc(100svh - 96px);
   overflow-y: auto;
   padding: clamp(26px, 5vw, 52px);
+  text-align: right;
   scrollbar-width: thin;
   scrollbar-color: rgba(255,107,157,.25) transparent;
 }
-.letter-rule { width: 54px; height: 1px; margin-bottom: 24px; background: var(--pink); box-shadow: 0 0 12px rgba(255,107,157,.6); }
+.letter-rule { width: 54px; height: 1px; margin: 0 0 24px auto; background: var(--pink); box-shadow: 0 0 12px rgba(255,107,157,.6); }
 .letter-text {
   min-height: 290px;
   margin: 24px 0 18px;

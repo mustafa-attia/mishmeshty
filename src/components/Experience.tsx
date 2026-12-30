@@ -280,7 +280,7 @@ function LoveLetter({ onContinue }: { onContinue: () => void }) {
   return (
     <CinematicScreen stageKey="letter">
       <ParticleField />
-      <motion.article className="glass-card letter-card" initial={{ opacity: 0, y: 30, rotateX: 4 }} animate={{ opacity: 1, y: 0, rotateX: 0 }} transition={{ duration: 1 }}>
+      <motion.article dir="rtl" className="glass-card letter-card" initial={{ opacity: 0, y: 30, rotateX: 4 }} animate={{ opacity: 1, y: 0, rotateX: 0 }} transition={{ duration: 1 }}>
         <div className="letter-rule" />
         <p className="eyebrow">{c.letter.title}</p>
         <div className="letter-text" aria-label={c.letter.message}>
