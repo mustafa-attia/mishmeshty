@@ -41,7 +41,7 @@ const stageIndex: Record<Stage, number> = {
 function ParticleField({ hearts = false }: { hearts?: boolean }) {
   return (
     <div className="particle-field" aria-hidden="true">
-      {Array.from({ length: hearts ? 18 : 32 }, (_, i) => (
+      {Array.from({ length: hearts ? 22 : 32 }, (_, i) => (
         <span
           key={i}
           className={hearts ? "heart-particle" : "glow-particle"}
@@ -88,13 +88,16 @@ function FlowerIntro({ onContinue }: { onContinue: () => void }) {
   const [showText, setShowText] = useState(false);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setShowText(true), 3000);
+    const timer = window.setTimeout(() => setShowText(true), 6800);
     return () => window.clearTimeout(timer);
   }, []);
 
   return (
     <CinematicScreen stageKey="flower">
-      <div className="flower-scene"><FlowerScene /></div>
+      <div className="flower-scene">
+        <FlowerScene />
+      </div>
+      <ParticleField hearts />
       <AnimatePresence>
         {showText && (
           <motion.div

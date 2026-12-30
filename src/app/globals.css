@@ -63,6 +63,19 @@ button { cursor: pointer; }
 }
 .flower-copy button { pointer-events: auto; margin: 0 auto; }
 
+@media (max-width: 520px) {
+  .experience-screen { padding: 48px 16px 24px; }
+  .flower-copy {
+    bottom: clamp(18px, 4vh, 34px);
+    width: calc(100% - 32px);
+  }
+  .flower-copy h1 {
+    margin-bottom: 14px;
+    font-size: clamp(24px, 7vw, 30px);
+    line-height: 1.2;
+  }
+}
+
 .center-stack { position: relative; z-index: 2; width: min(860px, 100%); text-align: center; display: flex; flex-direction: column; align-items: center; }
 .welcome-stack { gap: 14px; }
 .gift-icon {
@@ -143,13 +156,14 @@ button { cursor: pointer; }
 .heart-particle {
   position: absolute;
   bottom: -30px;
-  color: rgba(255,107,157,.38);
-  font-size: clamp(9px, 1.2vw, 16px);
+  color: rgba(255,145,184,.58);
+  font-size: clamp(17px, 2vw, 25px);
   opacity: 0;
+  text-shadow: 0 0 14px rgba(255,107,157,.3);
   animation: float-heart linear infinite;
 }
 @keyframes float-particle { 0% { opacity: 0; transform: translateY(0) } 12% { opacity: .7 } 85% { opacity: .18 } 100% { opacity: 0; transform: translateY(-105vh) } }
-@keyframes float-heart { 0% { opacity: 0; transform: translateY(0) rotate(-8deg) } 15% { opacity: .5 } 100% { opacity: 0; transform: translateY(-110vh) rotate(14deg) } }
+@keyframes float-heart { 0% { opacity: 0; transform: translate(0, 0) rotate(-8deg) } 15% { opacity: .58 } 55% { transform: translate(18px, -55vh) rotate(8deg) } 100% { opacity: 0; transform: translate(-12px, -110vh) rotate(14deg) } }
 
 .glass-card {
   position: relative;
